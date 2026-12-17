@@ -1,53 +1,37 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d0221,50:ff2a6d,100:05d9e8&text=VITOR%20BITENCOURT&fontColor=d1f7ff&fontSize=44&fontAlignY=38&desc=python%20developer%20%2F%2F%20automa%C3%A7%C3%B5es&descAlignY=60&descSize=16&animation=fadeIn" alt="Header" width="100%" />
+# Vitor Bitencourt
 
-<img src="assets/terminal-cyberpunk.svg" alt="Terminal animado — Vitor Bitencourt" width="620" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=05D9E8&center=true&vCenter=true&width=600&lines=%F0%9F%90%8D+python+automate.py;%E2%9A%99%EF%B8%8F+automatizando+o+trabalho+repetitivo...;%E2%9D%AF+Python+%2B+React+%2B+TypeScript+%2B+C%23;%E2%9D%AF+build+succeeded+%E2%9C%A8" alt="Typing SVG" />
+**Analista de Automações e Sistemas III**
 
 </div>
 
----
+Há 2 anos desenvolvo sistemas, sites e, principalmente, automações. Estou no 3º semestre de Ciência da Computação.
 
-<h3 align="center"><code>❯ ls ~/stack</code></h3>
+## Tecnologias
+
+| Área | O que uso |
+|:--|:--|
+| **Linguagens** | Python · JavaScript · TypeScript · C# |
+| **Web e APIs** | React · Node.js · FastAPI · Requests |
+| **Automação** | Selenium · Playwright · PyAutoGUI |
+| **Dados** | Pandas · OpenPyXL |
+| **Ferramentas** | Git · Docker · Linux · VS Code |
+
+## Estatísticas
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-0D0221?style=for-the-badge&logo=python&logoColor=F9F871" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-0D0221?style=for-the-badge&logo=javascript&logoColor=FF2A6D" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-0D0221?style=for-the-badge&logo=typescript&logoColor=05D9E8" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-0D0221?style=for-the-badge&logo=react&logoColor=05D9E8" alt="React" />
-<img src="https://img.shields.io/badge/C%23-0D0221?style=for-the-badge&logo=dotnet&logoColor=B967FF" alt="C#" />
-<br/>
-<img src="https://img.shields.io/badge/Git-0D0221?style=for-the-badge&logo=git&logoColor=FF2A6D" alt="Git" />
-<img src="https://img.shields.io/badge/VS_Code-0D0221?style=for-the-badge&logo=visualstudiocode&logoColor=05D9E8" alt="VS Code" />
-<img src="https://img.shields.io/badge/Linux-0D0221?style=for-the-badge&logo=linux&logoColor=F9F871" alt="Linux" />
+<img src="https://streak-stats.demolab.com?user=Vitor-BitencourtJ&background=000000&border=00C853&stroke=00C853&ring=00C853&fire=00C853&currStreakNum=00C853&currStreakLabel=00C853&sideNums=00C853&sideLabels=00C853&dates=8FBF9F&locale=pt_BR&disable_animations=true" alt="Estatísticas de contribuições no GitHub" />
 
 </div>
 
----
-
-<h3 align="center"><code>❯ cat ~/.stats</code></h3>
+## Contato
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Vitor-BitencourtJ&background=0D0221&ring=FF2A6D&fire=05D9E8&currStreakLabel=05D9E8&currStreakNum=D1F7FF&sideNums=D1F7FF&sideLabels=FF2A6D&dates=7A5C9E&stroke=FF2A6D&border=FF2A6D&locale=pt_BR" alt="GitHub Streak" />
-
-</div>
-
----
-
-<h3 align="center"><code>❯ ./contato.sh</code></h3>
-
-<div align="center">
-
-<a href="https://instagram.com/vitencur_" target="_blank"><img src="https://img.shields.io/badge/INSTAGRAM-FF2A6D?style=for-the-badge&logo=instagram&logoColor=0D0221" alt="Instagram" /></a>
-<a href="mailto:vitor.jacques100@gmail.com"><img src="https://img.shields.io/badge/GMAIL-F9F871?style=for-the-badge&logo=gmail&logoColor=0D0221" alt="Gmail" /></a>
-<a href="https://www.linkedin.com/in/vitor-bitencourt-9550992b3/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-05D9E8?style=for-the-badge&logo=linkedin&logoColor=0D0221" alt="LinkedIn" /></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:05d9e8,50:ff2a6d,100:0d0221" alt="Footer" width="100%" />
+<a href="https://www.linkedin.com/in/vitor-bitencourt-9550992b3/"><img height="56" src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyBmaWxsPSIjMDBDODUzIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
+<a href="mailto:vitor.jacques100@gmail.com"><img height="56" src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=00C853" alt="Gmail" /></a>
+<a href="https://instagram.com/vitencur_"><img height="56" src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=00C853" alt="Instagram" /></a>
 
 </div>
